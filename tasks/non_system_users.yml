@@ -1,0 +1,4 @@
+---
+- name: Fetch users
+  register: parse_users_out
+  ansible.builtin.script: "{{ scripts_dir }}/parse_users.py"
